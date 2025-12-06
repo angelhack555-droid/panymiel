@@ -1,0 +1,267 @@
+.mis-pedidos-container {
+            max-width: 1200px;
+            margin: 140px auto 50px;
+            padding: 30px;
+        }
+
+        .pedido-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .pedido-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .pedido-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .pedido-id {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .estado-badge {
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .estado-PENDIENTE { background: #fff3cd; color: #856404; }
+        .estado-CONFIRMADO { background: #cce5ff; color: #004085; }
+        .estado-EN_PREPARACION { background: #d1ecf1; color: #0c5460; }
+        .estado-LISTO_RECOJO { background: #d4edda; color: #155724; }
+        .estado-ENTREGADO { background: #28a745; color: white; }
+        .estado-CANCELADO { background: #f8d7da; color: #721c24; }
+
+        .pedido-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .info-item i {
+            color: #fb9c15;
+            font-size: 1.2rem;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .info-value {
+            color: #333;
+            font-size: 0.95rem;
+        }
+
+        .productos-lista {
+            margin-top: 20px;
+        }
+
+        .producto-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .producto-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .producto-nombre {
+            flex: 1;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .producto-cantidad {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .producto-precio {
+            font-weight: 700;
+            color: #fb9c15;
+        }
+
+        .pedido-total {
+            text-align: right;
+            padding: 15px;
+            background: linear-gradient(135deg, #fb9c15 0%, #ff9800 100%);
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .pedido-total .label {
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+        }
+
+        .pedido-total .value {
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-top: 5px;
+        }
+
+        .btn-ver-detalle {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #17a2b8;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s;
+            margin-top: 15px;
+        }
+
+        .btn-ver-detalle:hover {
+            background: #138496;
+            transform: translateX(5px);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+            color: #666;
+        }
+
+        .empty-state i {
+            font-size: 80px;
+            color: #ddd;
+            margin-bottom: 20px;
+        }
+
+        .empty-state h3 {
+            color: #999;
+            margin-bottom: 15px;
+        }
+
+        .empty-state .btn-1 {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+        }
+
+        .filtros-pedidos {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .filtro-btn {
+            padding: 10px 20px;
+            border: 2px solid #fb9c15;
+            background: white;
+            color: #fb9c15;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        .filtro-btn:hover,
+        .filtro-btn.activo {
+            background: #fb9c15;
+            color: white;
+        }
+
+        .timeline-estado {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 20px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        .timeline-step {
+            text-align: center;
+            flex: 1;
+            position: relative;
+        }
+
+        .timeline-step::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            width: 100%;
+            height: 2px;
+            background: #ddd;
+            z-index: 0;
+        }
+
+        .timeline-step:first-child::before {
+            left: 50%;
+            width: 50%;
+        }
+
+        .timeline-step:last-child::before {
+            width: 50%;
+        }
+
+        .timeline-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #ddd;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .timeline-step.completado .timeline-icon {
+            background: #28a745;
+        }
+
+        .timeline-step.actual .timeline-icon {
+            background: #fb9c15;
+            box-shadow: 0 0 0 4px rgba(251, 156, 21, 0.3);
+        }
+
+        .timeline-label {
+            font-size: 0.75rem;
+            color: #666;
+            font-weight: 600;
+        }
